@@ -70,10 +70,6 @@
    npm install
    npm run seed
    ```
-   Seeded demo accounts (for quick testing):
-   - **Customer:** `customer@swiftparcel.in` / `password123`
-   - **Agent:** `agent@swiftparcel.in` / `password123`
-   - **Admin:** `admin@swiftparcel.in` / `password123`
 
 ### 2. Backend (`node server.js` or `npm start`)
 ```bash
